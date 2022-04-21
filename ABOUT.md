@@ -1,0 +1,1 @@
+![alt text](https://github.com/maiamona/HotelWebsite/blob/master/img/ws3.PNG?raw=true)
